@@ -1,5 +1,5 @@
 import cvzone
-from cv2 import cv2
+import cv2
 
 from src.ai.plate_detection_controller import plateDetectionController
 from src.constants.assets.color_constants import Color_Constants

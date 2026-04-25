@@ -7,7 +7,7 @@ from PyQt5.QtWidgets import QMainWindow, QApplication, QPushButton, QFileDialog,
     QHeaderView, QVBoxLayout, QWidget, QScrollArea
 
 from PyQt5.QtGui import QPixmap, QPalette, QColor, QIcon, QBrush, QImage, QPainter
-from cv2 import cv2
+import cv2
 from faker import Faker
 
 from src.components.Charts.charts_controller import charts_Controller
